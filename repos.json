@@ -3,8 +3,7 @@
     {
       "url": "https://github.com/DoubleGhosty/cool_fox",
       "last_sha": "6ec6bb8978ad59bc8645200c643efe376075d0a2",
-      "default_branch": "main",
-      "last_checked_at": "2026-11-29T16:41:22.979189+00:00"
+      "default_branch": "main"
     },
     {
       "url": "https://github.com/LooperSalty/AnyXboxX",
@@ -23,9 +22,9 @@
     },
     {
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "last_sha": "55d069141eb85f83838b26b470d2ccd52a81ae9f",
+      "last_sha": "716a0c99d4c616c0b5f9a1b8b068af58ddb85f03",
       "default_branch": "main",
-      "last_checked_at": "2026-11-29T16:41:22.979189+00:00"
+      "last_checked_at": "2026-11-29T22:53:29.097653+00:00"
     },
     {
       "url": "https://github.com/DexNom/VIctory",
@@ -54,15 +53,15 @@
     },
     {
       "url": "https://github.com/xcl-dev/xcl",
-      "last_sha": "0fe06eb0f05459007ebfffc67bb9983acb3a832d",
+      "last_sha": "7b8e20e62d8a8392594004595dea32796febd730",
       "default_branch": "main",
-      "last_checked_at": "2026-11-29T16:41:22.979189+00:00"
+      "last_checked_at": "2026-11-29T22:53:29.097653+00:00"
     },
     {
       "url": "https://github.com/R0Y00/Xbox2Windows",
-      "last_sha": "c4b8a41b0d5c7cea9d84749cee2c3fa3a5632724",
+      "last_sha": "2ff74a6ac3e8f6d9c69e85996c698694d76bac18",
       "default_branch": "main",
-      "last_checked_at": "2026-11-29T16:41:22.979189+00:00"
+      "last_checked_at": "2026-11-29T22:53:29.097653+00:00"
     },
     {
       "url": "https://github.com/luizwidmer/palmetto",
@@ -71,9 +70,9 @@
     },
     {
       "url": "https://github.com/ProjectLeonida/mandy",
-      "last_sha": "0bc6e21a10a87fc34542e4c6a18720fa13cbd21b",
+      "last_sha": "452d1d1b68aa2da94d5f0eff43ad0a6a83bbbadf",
       "default_branch": "main",
-      "last_checked_at": "2026-11-29T16:41:22.979189+00:00"
+      "last_checked_at": "2026-11-29T22:53:29.097653+00:00"
     }
   ]
 }
