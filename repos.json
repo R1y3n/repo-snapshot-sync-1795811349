@@ -2,9 +2,9 @@
   "repos": [
     {
       "url": "https://github.com/DoubleGhosty/cool_fox",
-      "last_sha": "f36c79a85b24685d84d872d3d76ed5e9c97f2f73",
+      "last_sha": "e636b98a5449c45dc8c9f23cd9092b39dd51346f",
       "default_branch": "main",
-      "last_checked_at": "2026-11-28T19:07:44.572229+00:00"
+      "last_checked_at": "2026-11-29T00:33:56.340691+00:00"
     },
     {
       "url": "https://github.com/LooperSalty/AnyXboxX",
@@ -13,8 +13,9 @@
     },
     {
       "url": "https://github.com/stellarr-studio/kelvaroq",
-      "last_sha": "92606ea7f5da5bab74e4eee7f3045b060c7020a8",
-      "default_branch": "main"
+      "last_sha": "71aac6f7621dd1903cb5bb68afbfb2079214ec9a",
+      "default_branch": "main",
+      "last_checked_at": "2026-11-29T00:33:56.340691+00:00"
     },
     {
       "url": "https://github.com/fxceless/victory-fork",
@@ -23,9 +24,9 @@
     },
     {
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "last_sha": "32ecacfae73f40e13b2045e125c8bc4b9159419d",
+      "last_sha": "f9dfb76f284a59738c62b9b1a98461c2eeabeeaa",
       "default_branch": "main",
-      "last_checked_at": "2026-11-28T19:07:44.572229+00:00"
+      "last_checked_at": "2026-11-29T00:33:56.340691+00:00"
     },
     {
       "url": "https://github.com/DexNom/VIctory",
@@ -54,27 +55,26 @@
     },
     {
       "url": "https://github.com/xcl-dev/xcl",
-      "last_sha": "10d272970f25b02b72ebe3c883d02d74d4d4763b",
+      "last_sha": "fa204595a488c60c6c5f905244f0172072c9c2a9",
       "default_branch": "main",
-      "last_checked_at": "2026-11-28T19:07:44.572229+00:00"
+      "last_checked_at": "2026-11-29T00:33:56.340691+00:00"
     },
     {
       "url": "https://github.com/R0Y00/Xbox2Windows",
-      "last_sha": "eeb522775af3fa03dcfc78a891d4e6221c2452c4",
+      "last_sha": "212d4b5f6595e5b2fe2c981b0c89c6fa39409f5b",
       "default_branch": "main",
-      "last_checked_at": "2026-11-28T19:07:44.572229+00:00"
+      "last_checked_at": "2026-11-29T00:33:56.340691+00:00"
     },
     {
       "url": "https://github.com/luizwidmer/palmetto",
       "last_sha": "026035cd92727464872a8295f580a86e1ea8ae7b",
-      "default_branch": "main",
-      "last_checked_at": "2026-11-28T19:07:44.572229+00:00"
+      "default_branch": "main"
     },
     {
       "url": "https://github.com/ProjectLeonida/mandy",
-      "last_sha": "8b318bd4037e37a29bebda7417da0062d869f365",
+      "last_sha": "48bae6cade49aea69f63eb8871572dcd6931cd4b",
       "default_branch": "main",
-      "last_checked_at": "2026-11-28T19:07:44.572229+00:00"
+      "last_checked_at": "2026-11-29T00:33:56.340691+00:00"
     }
   ]
 }
