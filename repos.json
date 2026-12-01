@@ -3,8 +3,7 @@
     {
       "url": "https://github.com/DoubleGhosty/cool_fox",
       "last_sha": "164e130fe79d6c1d03d4c44080db141974b18f86",
-      "default_branch": "main",
-      "last_checked_at": "2026-11-30T14:43:15.543705+00:00"
+      "default_branch": "main"
     },
     {
       "url": "https://github.com/LooperSalty/AnyXboxX",
@@ -23,14 +22,15 @@
     },
     {
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "last_sha": "c71899d9e862e1f3b1383f78b7f5cc42a2c2a9cf",
+      "last_sha": "5fabb46eaf6ed8771321787f8871051abde69b9b",
       "default_branch": "main",
-      "last_checked_at": "2026-11-30T14:43:15.543705+00:00"
+      "last_checked_at": "2026-12-01T05:08:43.183266+00:00"
     },
     {
       "url": "https://github.com/DexNom/VIctory",
-      "last_sha": "4ad869278a348826516e9c3255ff3fd5a947c7c7",
-      "default_branch": "main"
+      "last_sha": "5683783b5c0a98e78e3152fb7074c6c2e8af55f6",
+      "default_branch": "main",
+      "last_checked_at": "2026-12-01T05:08:43.183266+00:00"
     },
     {
       "url": "https://github.com/myokex/victory-amd/tree/vi-fx3",
@@ -54,15 +54,15 @@
     },
     {
       "url": "https://github.com/xcl-dev/xcl",
-      "last_sha": "9dfbe3ea6653a9c76ef3ea0d66187a4b5407483b",
+      "last_sha": "d0832e614fa7d6ae027bb4feb27ccb9121f54a8f",
       "default_branch": "main",
-      "last_checked_at": "2026-11-30T14:43:15.543705+00:00"
+      "last_checked_at": "2026-12-01T05:08:43.183266+00:00"
     },
     {
       "url": "https://github.com/R0Y00/Xbox2Windows",
-      "last_sha": "35a3f6d6c162e019144cd923a50da171c72dde97",
+      "last_sha": "1c6340377e24208183c5fc638856c77fe49d2c94",
       "default_branch": "main",
-      "last_checked_at": "2026-11-30T14:43:15.543705+00:00"
+      "last_checked_at": "2026-12-01T05:08:43.183266+00:00"
     },
     {
       "url": "https://github.com/luizwidmer/palmetto",
@@ -71,9 +71,9 @@
     },
     {
       "url": "https://github.com/ProjectLeonida/mandy",
-      "last_sha": "b17b22d33155e55ba0d27ea87dd51aac331e5894",
+      "last_sha": "10bed9ff288213dea1aae7afd314f12f5e01cfaa",
       "default_branch": "main",
-      "last_checked_at": "2026-11-30T14:43:15.543705+00:00"
+      "last_checked_at": "2026-12-01T05:08:43.183266+00:00"
     }
   ]
 }
